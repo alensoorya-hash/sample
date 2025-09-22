@@ -1,0 +1,18 @@
+.title{
+  color:#333;
+  text-align: center;
+  font-size: 50px;
+  font-weight: bold;
+}
+.ButtonStyle{
+  font-size: 30px;
+  padding: 10px;
+  margin-left: 12px;
+  font-weight: bold;
+  border-radius: 20px;
+  border-color: gainsboro;
+ 
+}
+.wrapper{
+  justify-self: center;
+}
